@@ -172,5 +172,4 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
-
-conversation_history.json
+scripts/question_gen.py
